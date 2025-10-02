@@ -1,0 +1,100 @@
+/* App.css */
+
+/* Style the navigation */
+/* Set a gradient background with greenish tones */
+/* Import Poppins font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap');
+
+/* This is for the overall background with the gradient */
+body {
+  background: linear-gradient(135deg, rgb(240, 238, 236), #6d6d6d, #656666, #6a6b6a,#6d6d6d);
+  font-family: 'Poppins', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #f8f8f8;
+  line-height: 1.6;
+  height: 100vh; /* Ensures the body takes up the full height */
+}
+
+/* This is the glass effect applied to a specific element */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.2); /* Semi-transparent background */
+  border-radius: 10px; /* Round the corners */
+  padding: 20px; /* Add some space inside the glass container */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Add a subtle shadow */
+  width: 300px; /* Width of the glass box */
+  margin: 50px auto; /* Center it in the middle of the screen */
+  border: 1px solid rgba(255, 255, 255, 0.3); /* Light border for better visibility */
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 500; /* Slightly bolder headers */
+}
+
+/* Example: Adding the same greenish gradient to other elements (optional) */
+div {
+  background:  linear-gradient(135deg, rgb(255, 161, 73), #ff8a00, #397afc, #2ef54c, #74ffc5); /* Mixed vibrant colors *
+  /* A mixed combo of vibrant colors: fuchsia (#f06), orange (#ff8a00), purple (#8e44ad), mint green (#2ce9aa), and soft teal (#74ffc5) */
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  color: #fff; /* Light text for readability */
+}
+
+nav {
+  text-align: center;
+  margin: 20px 0;
+}
+
+/* Flexbox container for horizontal links */
+.horizontal-nav {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.horizontal-nav li {
+  list-style: none;
+  font-size: 1.2rem;
+  padding: 8px 15px;
+  border-radius: 5px;
+  background:  linear-gradient(135deg, rgb(73, 255, 131), #00d5ff, #4ff78f);;
+  transition: transform 0.3s, background 0.3s;
+  color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.horizontal-nav li:hover {
+  background: #ff5733;
+  transform: scale(1.1);
+  color: #fefefe;
+  cursor: pointer;
+}
+
+/* Updated Container for vertical links with mixed color gradient */
+.vertical-nav {
+  display: block; /* Default vertical flow */
+  text-align: center;
+}
+
+.vertical-nav li {
+  list-style: none;
+  margin: 10px 0;
+  font-size: 1.2rem;
+  padding: 20px 55px;
+  border-radius: 5px;
+  background:  linear-gradient(135deg, rgb(255, 161, 73), #ff8a00, #feffff, #138808, #74ffc5); /* Mixed vibrant colors */
+  transition: transform 0.3s, background 0.3s;
+  color: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.vertical-nav li:hover {
+  background: #ff4081;
+  transform: translateY(-5px);
+  color: #fefefe;
+  cursor: pointer;
+}
+
